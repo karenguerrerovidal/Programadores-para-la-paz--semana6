@@ -1,0 +1,30 @@
+const express = require('express');
+ const app = express();
+ const PUERTO = 3000;
+ app.use(express.json());
+ // Ruta de prueba inicial
+ app.get('/', (req, res) => {
+   res.send('✅ Servidor Express - Semana 6 funcionando correctamente');
+ });
+ // Ruta para recibir registro
+ app.post('/registro', (req, res) => {
+   const nombre = req.body.nombre;
+   const mensaje = req.body.mensaje;
+   res.json({
+     estado: "Datos recibidos",
+     nombre: nombre,
+     mensaje: mensaje
+   });
+ });
+ // Ruta para recibir incidencia
+ app.post('/incidencia', (req, res) => {
+   const tipo = req.body.tipo;
+   const descripcion = req.body.descripcion;
+   res.json({
+     estado: "Incidencia registrada",
+     tipo: tipo,
+     descripcion: descripcion
+   });
+ });
+ app.listen(PUERTO, () => {
+   console.log(`Servidor corriendo en el puerto ${PUERTO}`);

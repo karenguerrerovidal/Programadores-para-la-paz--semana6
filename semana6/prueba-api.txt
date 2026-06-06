@@ -1,0 +1,22 @@
+Prueba de envío de datos al servidor:
+
+1. Petición enviada:
+   - Método: POST
+   - Dirección: http://localhost:3000/registro
+
+2. Datos enviados en formato JSON:
+{
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+3. Respuesta que devuelve el servidor:
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+Explicación:
+El servidor puede leer los datos porque tiene configurada la línea `app.use(express.json())`, que interpreta el formato JSON. Los datos se obtienen desde `req.body` y se devuelve una confirmación.
+

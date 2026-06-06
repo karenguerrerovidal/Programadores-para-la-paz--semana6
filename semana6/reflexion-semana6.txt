@@ -1,0 +1,4 @@
+Reflexión de la actividad:
+
+En esta semana aprendí qué es JSON, para qué sirve y cómo se usa para intercambiar información entre aplicaciones. También aprendí a crear un servidor básico con Express, configurarlo para recibir datos y organizar los archivos de mi proyecto para cumplir con los requisitos de entrega.
+

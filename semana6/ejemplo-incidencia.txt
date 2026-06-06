@@ -1,0 +1,6 @@
+Ejemplo de incidencia:
+
+- Problema: El servidor no recibía los datos que enviaba el usuario
+- Causa: Faltaba configurar el soporte para formato JSON
+- Solución: Se agregó la línea `app.use(express.json())` para que el servidor pueda leer y procesar la información correctamente
+
